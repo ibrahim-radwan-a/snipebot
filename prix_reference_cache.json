@@ -1,0 +1,13 @@
+{
+  "Paris 1er": {
+    "meilleursagents_slug": "paris-1er-arrondissement-75001",
+    "zipcode": "75001",
+    "department": "75",
+    "city": "Paris",
+    "label": "Paris 1er",
+    "prix_bas": 11064,
+    "prix_moyen": 12294,
+    "prix_haut": 13523,
+    "cached_at": "2026-03-26T10:11:31.488327"
+  }
+}

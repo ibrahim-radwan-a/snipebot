@@ -1,0 +1,17 @@
+# Secrets — ne jamais mettre sur GitHub
+.env
+
+# Base de données anti-doublons (locale)
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
